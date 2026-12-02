@@ -1,5 +1,5 @@
 ---
-title: "フロントエンドリプレイスの失敗から考える、AI時代のテスト設計"
+title: "フロントエンドリプレイスのつまづきから考える、AI時代のテスト設計"
 emoji: "🧪"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["テスト", "テスト設計", "ai", "claudecode", "react"]

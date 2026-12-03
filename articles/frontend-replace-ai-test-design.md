@@ -1,9 +1,10 @@
 ---
 title: "フロントエンドリプレイスのつまづきから考える、AI時代のテスト設計"
-emoji: "🧪"
+emoji: "⛴️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["テスト", "テスト設計", "ai", "claudecode", "react"]
-published: false
+published: true
+published_at: 2026-12-04 09:00
 publication_name: "hacobell_dev"
 ---
 
@@ -221,6 +222,7 @@ publication_name: "hacobell_dev"
 果たして、それで十分な検証ができているのでしょうか。
 
 今回の障害でいえば、フロントエンドのコードをいくら網羅しても、実際にどんなデータが DB に保存されるかまでは分かりません。
+ユーザーが入力する値や操作のパターンは多岐にわたり、コードだけでは実際の使われ方を把握しきれないのです。
 
 フロントエンドの中でも、例えば Windows 端末でのみ発生する不具合に遭遇したことがあります。
 これも、そもそも考慮していなければ検証されません。
